@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css?family=Barlow:500,700');
+@import url('https://fonts.googleapis.com/css?family=Lora:400');
+
+body
+{
+  font-family: 'Barlow', Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.content
+{
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.card
+{
+  position: relative;
+  text-align: center;
+  padding-top: 15px;
+  padding-right: 15px;
+  padding-bottom: 15px;
+  padding-left: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.125);
+  transition: box-shadow 0.59s, transform 0.59s;
+  transform: scale(0.95, 0.95);
+}
+
+.card .btn-undo
+{
+  cursor: pointer;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 21px;
+}
+
+.card .btn-undo:hover
+{
+  color: #000;
+}
+
+.card:not(.answered)
+{
+  cursor: pointer;
+}
+
+.card:not(.answered) .btn-undo
+{
+  display: none;
+}
+
+.answered.card
+{
+  background-color: #cfcfcf;
+  opacity: 0.5;
+}
+
+.card:not(.answered):hover
+{
+  box-shadow: 0 4px 12px rgba(0,0,0,0.33);
+  transform: scale(1.05, 1.05) rotateZ(-1.5deg);
+}
+
+.card:not(.answered):hover .label-q
+{
+  color: #000;
+}
+
+.col-card
+{
+  margin-bottom: 30px;
+}
+
+.col-card:nth-child(10n+0) .card:not(.answered)
+{
+  background-color: rgb(255, 138, 128);
+}
+
+.col-card:nth-child(10n+1) .card:not(.answered)
+{
+  background-color: rgb(255, 209, 128);
+}
+
+.col-card:nth-child(10n+2) .card:not(.answered)
+{
+  background-color: rgb(255, 255, 141);
+}
+
+.col-card:nth-child(10n+3) .card:not(.answered)
+{
+  background-color: rgb(204, 255, 144);
+}
+
+.col-card:nth-child(10n+4) .card:not(.answered)
+{
+  background-color: rgb(167,255,235);
+}
+
+.col-card:nth-child(10n+5) .card:not(.answered)
+{
+  background-color: rgb(128, 216, 255);
+}
+
+.col-card:nth-child(10n+6) .card:not(.answered)
+{
+  background-color: rgb(130, 177, 255);
+}
+
+.col-card:nth-child(10n+7) .card:not(.answered)
+{
+  background-color: rgb(179, 136, 255);
+}
+
+.col-card:nth-child(10n+8) .card:not(.answered)
+{
+  background-color: rgb(215, 204, 200);
+}
+
+.col-card:nth-child(10n+9) .card:not(.answered)
+{
+  background-color: rgb(207, 216, 220);
+}
+
+.label-q
+{
+  font-size: 24vw;
+  line-height: 1;
+  font-family: 'Lora', Times New Roman, serif;
+}
+
+.answered .label-q
+{
+  color: #999;
+}
+
+.title-question
+{
+  text-transform: uppercase;
+}
+
+.container-question
+{
+  font-size: 24px;
+  padding-top: 15px;
+  padding-right: 30px;
+  padding-bottom: 15px;
+  padding-left: 30px;
+}
+
+.modal-backdrop.in
+{
+  opacity: 0.7;
+}
+
+.modal.fade .modal-dialog
+{
+  transform: translateY(75%);
+}
+
+.modal.fade.in .modal-dialog
+{
+  transform: translateY(50%);
+}
+
+@media(min-width:768px)
+{
+  .container-question
+  {
+    font-size: 32px;
+    padding-top: 30px;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+  }
+}
+
+@media(min-width:992px)
+{
+  .label-q
+  {
+    font-size: 18vw;
+  }
+}
+
+@media(min-width:1200px)
+{
+  .label-q
+  {
+    font-size: 12vw;
+  }
+}
