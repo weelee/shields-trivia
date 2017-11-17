@@ -182,6 +182,11 @@ body
   {
     font-size: 18vw;
   }
+
+  .container-question
+  {
+    font-size: 40px;
+  }
 }
 
 @media(min-width:1200px)
@@ -189,5 +194,10 @@ body
   .label-q
   {
     font-size: 12vw;
+  }
+
+  .container-question
+  {
+    font-size: 48px;
   }
 }
